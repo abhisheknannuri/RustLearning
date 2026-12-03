@@ -2,3 +2,4 @@
 **/*.rs.bk
 Cargo.lock
 hello_world/main
+booking_details.json
